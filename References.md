@@ -11,12 +11,12 @@ Java Edition, specifically release version 1.12.2
 
 ## Transportation
 
-[## Foodstuffs](https://minecraft.gamepedia.com/Food)
+## [Foodstuffs](https://minecraft.gamepedia.com/Food)
 
-Miscellaneous
+## Miscellaneous
 
 
-[# The Lost Cities](https://minecraft.curseforge.com/projects/the-lost-cities) mod
+# [The Lost Cities](https://minecraft.curseforge.com/projects/the-lost-cities) mod
 
 [Guidebook](https://minecraft.curseforge.com/projects/guidebook) mod
 
