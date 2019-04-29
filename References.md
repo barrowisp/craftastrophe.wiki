@@ -79,13 +79,31 @@ pre-reqs to a mundane potion include glass, glass bottle, and water bottle
 # [Industrial Craft 2](https://minecraft.curseforge.com/projects/industrial-craft) mod
 
 ### Tier 1
-maybe rubber, copper cable, forge hammer
+maybe tin ingot, [forge hammer](https://wiki.industrial-craft.net/index.php?title=Forge_Hammer), [tin_plate?](https://wiki.industrial-craft.net/index.php?title=Tin_Plate),  
+[tin_item_casing?](https://wiki.industrial-craft.net/index.php?title=Tin_Item_Casing), [cutter](https://wiki.industrial-craft.net/index.php?title=Cutter),[tin_cable?](https://wiki.industrial-craft.net/index.php?title=Tin_Cable), [treetap](https://wiki.industrial-craft.net/index.php?title=Treetap), [rubber](https://wiki.industrial-craft.net/index.php?title=Rubber), [insulated_tin_cable?](https://wiki.industrial-craft.net/index.php?title=Insulated_Tin_Cable)
 
 ### Tier 2
-maybe Macerator, Iron Furnace, Batbox
+[iron_Furnace?](https://wiki.industrial-craft.net/index.php?title=Iron_Furnace), 
+[Basic_Machine_Casing?](https://wiki.industrial-craft.net/index.php?title=Basic_Machine_Casing), (), ()
+
+
+[copper_cable?](https://wiki.industrial-craft.net/index.php?title=Copper_Cable), [Insulated_Copper_Cable?](https://wiki.industrial-craft.net/index.php?title=Insulated_Copper_Cable)
+
+[Electronic_Circuit?](https://wiki.industrial-craft.net/index.php?title=Electronic_Circuit), 
+[macerator](https://wiki.industrial-craft.net/index.php?title=Macerator), 
+
+
+[generator?](https://wiki.industrial-craft.net/index.php?title=Generator), 
+[electric_Furnace?](https://wiki.industrial-craft.net/index.php?title=Electric_Furnace), 
+empty [re_battery_0](https://wiki.industrial-craft.net/index.php?title=RE_Battery), 
+[Batbox](https://wiki.industrial-craft.net/index.php?title=BatBox)
+
+[Water_Mill?](https://wiki.industrial-craft.net/index.php?title=Water_Mill), 
+[solar_Panel?](https://wiki.industrial-craft.net/index.php?title=Solar_Panel), 
+[extractor](https://wiki.industrial-craft.net/index.php?title=Extractor)
 
 ### Tier 3
-...
+everything else
 
 -----
 # [Immersive Engineering](https://minecraft.curseforge.com/projects/immersive-engineering) mod
